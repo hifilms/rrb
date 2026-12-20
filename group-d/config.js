@@ -56,7 +56,7 @@ const APP_CONFIG = {
           id: "biology",
           title: "Biology",
           folder: "science/biology",
-          totalSets: 7
+          totalSets: 15
         },
         {
           id: "physics",
@@ -74,7 +74,7 @@ const APP_CONFIG = {
           id: "environment",
           title: "Environment",
           folder: "science/environment",
-          totalSets: 2
+          totalSets: 6
         }
       ]
     },
