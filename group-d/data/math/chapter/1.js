@@ -91,13 +91,13 @@ window.MCQ_DATA = [
     answer: 1
   },
   {
-    question: "যদি $16 \\sin y + \\cos y = \\sqrt{16} \\sin y$ হয়, তবে $\\tan y$ এর মান কত?",
-    options: [
-      "$\\frac{-16 - \\sqrt{16}}{256}$",
-      "$\\frac{-17 - \\sqrt{16}}{240}$",
-      "$\\frac{-16 - \\sqrt{16}}{240}$",
-      "$\\frac{-16 - \\sqrt{16}}{224}$"
-    ],
-    answer: 2
-  }
+  question: "যদি $16 \\sin y + \\cos y = \\sqrt{16} \\sin y$ হয়, তবে $\\tan y$ এর মান কত?",
+  options: [
+    "$-\\frac{1}{16}$",
+    "$-\\frac{1}{14}$",
+    "$-\\frac{1}{12}$",
+    "$-\\frac{1}{10}$"
+  ],
+  answer: 2
+}
 ];
