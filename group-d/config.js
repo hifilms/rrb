@@ -74,7 +74,7 @@ const APP_CONFIG = {
           id: "environment",
           title: "Environment",
           folder: "science/environment",
-          totalSets: 6
+          totalSets: 9
         }
       ]
     },
