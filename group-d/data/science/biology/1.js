@@ -156,7 +156,7 @@ window.MCQ_DATA = [
       "$1\\text{ mm}$",
       "$0.1\\text{ mm}$",
       "$0.01\\text{ mm}$",
-      "$10\\text{ \\mu m}$"
+      "$10\\text{ μm}$"
     ],
     answer: 1
   },
@@ -171,7 +171,7 @@ window.MCQ_DATA = [
     answer: 1
   },
   {
-    question: "আকারের ঊর্ধ্বক্রম বা অধঃক্রম অনুযায়ী নিচের কোন স্কেলটি সঠিক?<br><table class=\"q-table\"><tr><th>বস্তু</th><th>আনুমানিক স্কেল</th></tr><tr><td>মুরগির ডিম (Chicken egg)</td><td>$0.1\\text{ m}$ এর কাছাকাছি</td></tr><tr><td>মাইটোকন্ড্রিয়ন (Mitochondrion)</td><td>$1\\text{ \\mu m}$ এর কাছাকাছি</td></tr><tr><td>রাইবোজোম (Ribosomes)</td><td>$10\\text{ nm}$ এর কাছাকাছি</td></tr><tr><td>পরমাণু (Atoms)</td><td>$0.1\\text{ nm}$ এর কাছাকাছি</td></tr></table>",
+    question: "আকারের ঊর্ধ্বক্রম বা অধঃক্রম অনুযায়ী নিচের কোন স্কেলটি সঠিক?<br><table class=\"q-table\"><tr><th>বস্তু</th><th>আনুমানিক স্কেল</th></tr><tr><td>মুরগির ডিম (Chicken egg)</td><td>$0.1\\text{ m}$ এর কাছাকাছি</td></tr><tr><td>মাইটোকন্ড্রিয়ন (Mitochondrion)</td><td>$1\\text{ μm}$ এর কাছাকাছি</td></tr><tr><td>রাইবোজোম (Ribosomes)</td><td>$10\\text{ nm}$ এর কাছাকাছি</td></tr><tr><td>পরমাণু (Atoms)</td><td>$0.1\\text{ nm}$ এর কাছাকাছি</td></tr></table>",
     options: [
       "শুধুমাত্র প্রথম দুটি সঠিক",
       "শুধুমাত্র শেষ দুটি সঠিক",
@@ -271,22 +271,22 @@ window.MCQ_DATA = [
     answer: 1
   },
   {
-    question: "মাইক্রোস্কোপের ফিল্ড অফ ভিউয়ের (field of view) ব্যাস $5\\text{ mm}$ হলে মাইক্রোমিটারে ($\\text{\\mu m}$) এর মান কত হবে?",
+    question: "মাইক্রোস্কোপের ফিল্ড অফ ভিউয়ের (field of view) ব্যাস $5\\text{ mm}$ হলে মাইক্রোমিটারে ($\\text{μm}$) এর মান কত হবে?",
     options: [
-      "$50\\text{ \\mu m}$",
-      "$500\\text{ \\mu m}$",
-      "$5000\\text{ \\mu m}$",
-      "$50000\\text{ \\mu m}$"
+      "$50\\text{ μm}$",
+      "$500\\text{ μm}$",
+      "$5000\\text{ μm}$",
+      "$50000\\text{ μm}$"
     ],
     answer: 2
   },
   {
-    question: "একটি অণুবীক্ষণ যন্ত্রের দৃশ্যমান ক্ষেত্রের ব্যাস $5000\\text{ \\mu m}$ এবং ওই ব্যাস বরাবর সরলরেখায় $25$টি পেঁয়াজের কোষ দেখা গেলে একটি কোষের আনুমানিক আকার কত হবে?",
+    question: "একটি অণুবীক্ষণ যন্ত্রের দৃশ্যমান ক্ষেত্রের ব্যাস $5000\\text{ μm}$ এবং ওই ব্যাস বরাবর সরলরেখায় $25$টি পেঁয়াজের কোষ দেখা গেলে একটি কোষের আনুমানিক আকার কত হবে?",
     options: [
-      "$125\\text{ \\mu m}$",
-      "$200\\text{ \\mu m}$",
-      "$250\\text{ \\mu m}$",
-      "$500\\text{ \\mu m}$"
+      "$125\\text{ μm}$",
+      "$200\\text{ μm}$",
+      "$250\\text{ μm}$",
+      "$500\\text{ μm}$"
     ],
     answer: 1
   },
@@ -294,7 +294,7 @@ window.MCQ_DATA = [
     question: "কোষের প্রকৃত আকার নির্ণয়ের সূত্রটি নিচের কোনটি?",
     options: [
       "কোষের সংখ্যা $\\div$ দৃশ্যমান ক্ষেত্রের ব্যাস",
-      "দৃশ্যমান ক্ষেত্রের ব্যাস ($\\text{\\mu m}$) $\\div$ ব্যাস বরাবর কোষের সংখ্যা",
+      "দৃশ্যমান ক্ষেত্রের ব্যাস ($\\text{μm}$) $\\div$ ব্যাস বরাবর কোষের সংখ্যা",
       "মোট বিবর্ধন $\\times$ কোষের সংখ্যা",
       "আইপিস ক্ষমতা $\\div$ অবজেক্টিভ ক্ষমতা"
     ],
@@ -341,7 +341,7 @@ window.MCQ_DATA = [
     answer: 1
   },
   {
-    question: "নিচের কোন জোড়াটি সঠিক নয়?<br>I. Limit of resolution of human eye — $0.1\\text{ mm}$<br>II. Near point of human eye — $25\\text{ cm}$<br>III. $1\\text{ mm}$ — $100\\text{ \\mu m}$",
+    question: "নিচের কোন জোড়াটি সঠিক নয়?<br>I. Limit of resolution of human eye — $0.1\\text{ mm}$<br>II. Near point of human eye — $25\\text{ cm}$<br>III. $1\\text{ mm}$ — $100\\text{ μm}$",
     options: [
       "কেবল I",
       "কেবল II",
@@ -361,7 +361,7 @@ window.MCQ_DATA = [
     answer: 1
   },
   {
-    question: "একটি কোষের আনুমানিক আকার $200\\text{ \\mu m}$ হলে $100\\text{X}$ বিবর্ধনে এটি কতগুণ বড় দেখাবে?",
+    question: "একটি কোষের আনুমানিক আকার $200\\text{ μm}$ হলে $100\\text{X}$ বিবর্ধনে এটি কতগুণ বড় দেখাবে?",
     options: [
       "$20\\text{ গুণ}$",
       "$100\\text{ গুণ}$",
@@ -374,7 +374,7 @@ window.MCQ_DATA = [
     question: "আকারের স্কেলে 'Most bacteria' সাধারণত কোন সীমার মধ্যে অবস্থান করে?",
     options: [
       "$1\\text{ m}$ থেকে $10\\text{ m}$",
-      "$1\\text{ \\mu m}$ থেকে $10\\text{ \\mu m}$ এর কাছাকাছি",
+      "$1\\text{ μm}$ থেকে $10\\text{ μm}$ এর কাছাকাছি",
       "$0.1\\text{ nm}$ থেকে $1\\text{ nm}$",
       "$100\\text{ m}$ থেকে $1\\text{ km}$"
     ],
