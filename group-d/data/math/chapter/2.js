@@ -1,4 +1,4 @@
-window.MCQ_SET_TITLE = "Type2";
+window.MCQ_SET_TITLE = "Type 2";
 window.MCQ_DATA = [
   {
     question: "যদি $69^{0.63} = x$, $69^{0.6} = y$ এবং $x^z = y^2$ হয়, তাহলে $z$-এর মান কত?",
