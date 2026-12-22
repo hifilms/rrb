@@ -1,6 +1,6 @@
 const APP_CONFIG = {
   appName: "MCQ Pro",
-  lockPin: "901215",
+  lockPin: "151290",
   brandSvg: `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>`,
   categories: [
     {
@@ -12,7 +12,7 @@ const APP_CONFIG = {
           id: "pyq",
           title: "PYQ",
           folder: "math/pyq",
-          totalSets: 9
+          totalSets: 16
         },
         {
           id: "chapter",
@@ -31,7 +31,7 @@ const APP_CONFIG = {
           id: "reasoning_pyq",
           title: "PYQ",
           folder: "reasoning/pyq",
-          totalSets: 9
+          totalSets: 16
         },
         {
           id: "reasoning_chapter",
@@ -50,7 +50,7 @@ const APP_CONFIG = {
           id: "science_pyq",
           title: "PYQ",
           folder: "science/pyq",
-          totalSets: 2
+          totalSets: 9
         },
         {
           id: "biology",
