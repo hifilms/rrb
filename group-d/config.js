@@ -18,7 +18,7 @@ const APP_CONFIG = {
           id: "chapter",
           title: "Typewise",
           folder: "math/chapter",
-          totalSets: 2
+          totalSets: 3
         }
       ]
     },
@@ -37,7 +37,7 @@ const APP_CONFIG = {
           id: "reasoning_chapter",
           title: "Typewise",
           folder: "reasoning/chapter",
-          totalSets: 7
+          totalSets: 1
         }
       ]
     },
