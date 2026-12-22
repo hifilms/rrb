@@ -56,13 +56,13 @@ const APP_CONFIG = {
           id: "biology",
           title: "Biology",
           folder: "science/biology",
-          totalSets: 15
+          totalSets: 24
         },
         {
           id: "physics",
           title: "Physics",
           folder: "science/physics",
-          totalSets: 12
+          totalSets: 27
         },
         {
           id: "chemistry",
