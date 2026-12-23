@@ -1,4 +1,4 @@
-window.MCQ_SET_TITLE = "RRB Technician Grade III 2026 (SET-5)";
+window.MCQ_SET_TITLE = "RRB Technician Grade III (SET-5)";
 window.MCQ_DATA = [
   {
     question: "একজন শিক্ষার্থী একটি সরলরৈখিক পথে হাঁটার সময় $50$ সেকেন্ডে মোট $200$ মিটার দূরত্ব (distance) অতিক্রম করে এবং তার সরণ (displacement) হয় $120$ মিটার। এই পরিস্থিতিতে গড় দ্রুতি (average speed) ও গড় বেগের (average velocity) মধ্যকার সম্পর্ককে নিচের কোন বিবৃতিটি সবচেয়ে ভালোভাবে প্রকাশ করে?",
