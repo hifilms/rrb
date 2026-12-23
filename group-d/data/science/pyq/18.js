@@ -1,4 +1,4 @@
-window.MCQ_SET_TITLE = "RRB Technician Grade III 2026 (SET-9)";
+window.MCQ_SET_TITLE = "RRB Technician Grade III (SET-9)";
 window.MCQ_DATA = [
   {
     question: "একটি ফসফরাস পরমাণুর (phosphorus atom) ইলেকট্রন বিন্যাস $2, 8, 5$ হয়। এর যোজ্যতা (valency) কত এবং এটি কীভাবে স্থায়িত্ব (stability) অর্জন করে?",
