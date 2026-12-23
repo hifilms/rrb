@@ -12,7 +12,7 @@ const APP_CONFIG = {
           id: "pyq",
           title: "PYQ",
           folder: "math/pyq",
-          totalSets: 16
+          totalSets: 26
         },
         {
           id: "chapter",
@@ -31,7 +31,7 @@ const APP_CONFIG = {
           id: "reasoning_pyq",
           title: "PYQ",
           folder: "reasoning/pyq",
-          totalSets: 16
+          totalSets: 26
         },
         {
           id: "reasoning_chapter",
@@ -50,7 +50,7 @@ const APP_CONFIG = {
           id: "science_pyq",
           title: "PYQ",
           folder: "science/pyq",
-          totalSets: 9
+          totalSets: 19
         },
         {
           id: "biology",
