@@ -1,4 +1,4 @@
-window.MCQ_SET_TITLE = "RRB Technician Grade III 2026 (SET-6)";
+window.MCQ_SET_TITLE = "RRB Technician Grade III (SET-6)";
 window.MCQ_DATA = [
   {
     question: "পৃথিবীর কোনো স্থান কতটা সৌরশক্তি (solar energy) পাবে, তার ওপর অক্ষাংশের (latitude) প্রভাব কী?",
