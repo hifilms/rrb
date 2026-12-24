@@ -1,203 +1,53 @@
-window.MCQ_SET_TITLE = "Analogy — Letter";
+window.MCQ_SET_TITLE = "Analogy - (type 1)";
 window.MCQ_DATA = [
   {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $FCBY$, $CZYV$-এর সাথে সম্পর্কিত। একইভাবে $HEDA$, $EBAX$-এর সাথে সম্পর্কিত। একই যুক্তি অনুসরণ করলে $KHGD$ নিচের কোনটির সাথে সম্পর্কিত?",
-    options: ["HDCA", "HECA", "HEDA", "HFCJ"],
+    question: "LIF : HEB এবং WUH : SQD — এই দুটি জোড়ের একই প্যাটার্ন অনুসরণকারী জোড়াটি বেছে নাও।",
+    options: ["TQV : PMR", "KOT : GKQ", "JLG : EGC", "HRP : DOL"],
     answer: 0
   },
   {
-    question: "যে জোড়াটি নিচে দেওয়া দুটি জোড়ার মতো একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো। উভয় জোড়াই একই প্যাটার্ন অনুসরণ করে।<br>$IHJ$-$FEG$<br>$JIK$-$GFH$",
-    options: ["WUV-SRT", "WVX-SST", "WVX-TSU", "WUV-TSU"],
-    answer: 0
-  },
-  {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $EHFJ$, $FIGK$-এর সাথে সম্পর্কিত। একইভাবে $WZXB$, $XAYC$-এর সাথে সম্পর্কিত। একই যুক্তি অনুসরণ করলে $ADBF$ নিচের কোনটির সাথে সম্পর্কিত?",
-    options: ["BECG", "BFBI", "BEBG", "BDBG"],
-    answer: 0
-  },
-  {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $AROW$, $HYVD$-এর সাথে সম্পর্কিত। একইভাবে $CTQY$, $JAXF$-এর সাথে সম্পর্কিত। প্রদত্ত বিকল্পগুলোর মধ্যে কোনটির সাথে $XOLT$ একই যুক্তিতে সম্পর্কিত?",
-    options: ["EVSA", "EASW", "ESQW", "HFDH"],
-    answer: 0
-  },
-  {
-    question: "যে জোড়াটি নিচে দেওয়া দুটি জোড়ার মতো একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো। উভয় জোড়াই একই প্যাটার্ন অনুসরণ করে।<br>$OLH$-$LIE$<br>$EBX$-$BYU$",
-    options: ["TPK-QNJ", "TQM-PNI", "TPK-PMI", "TQM-QNJ"],
-    answer: 0
-  },
-  {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $OQTU$, $SUXY$-এর সাথে সম্পর্কিত। একইভাবে $EGJK$, $IKNO$-এর সাথে সম্পর্কিত। একই যুক্তি অনুসরণ করলে $FHKL$ নিচের কোনটির সাথে সম্পর্কিত?",
-    options: ["JKNP", "JMNQ", "JLNP", "JLOP"],
+    question: "DIP : GLS এবং BST : EVW — এই দুটি জোড়ের একই প্যাটার্ন অনুসরণকারী জোড়াটি বেছে নাও।",
+    options: ["TEL : VHP", "CIG : FKJ", "HKD : KNG", "EHL : IFP"],
     answer: 2
   },
   {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $BWDK$, $FAHO$-এর সাথে সম্পর্কিত। একইভাবে $MLGI$, $QPKM$-এর সাথে সম্পর্কিত। প্রদত্ত বিকল্পগুলোর মধ্যে কোনটির সাথে $NKHO$ একই যুক্তিতে সম্পর্কিত?",
-    options: ["OMKS", "ROLS", "SPMT", "ROLT"],
+    question: "MLJ : LKI এবং XWU : WVT — এই দুটি জোড়ের একই প্যাটার্ন অনুসরণকারী জোড়াটি বেছে নাও।",
+    options: ["FEC : DDA", "FDA : EDB", "FDA : DCA", "FEC : EDB"],
     answer: 3
   },
   {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $MKIM$, $QOMQ$-এর সাথে সম্পর্কিত। একইভাবে $JHFJ$, $NLJN$-এর সাথে সম্পর্কিত। প্রদত্ত বিকল্পগুলোর মধ্যে কোনটির সাথে $DBZD$ একই যুক্তিতে সম্পর্কিত?",
-    options: ["HFCH", "HECH", "HGCJ", "EXCD"],
-    answer: 0
-  },
-  {
-    question: "যে জোড়াটি নিচে দেওয়া দুটি জোড়ার মতো একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো। উভয় জোড়াই একই প্যাটার্ন অনুসরণ করে।<br>$XZC$-$EGJ$<br>$MOR$-$TVY$",
-    options: ["LMO-SUX", "LNQ-RUW", "LNQ-SUX", "LMO-RTW"],
-    answer: 2
-  },
-  {
-    question: "যে জোড়াটি নিচে দেওয়া দুটি জোড়ার মতো একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো। উভয় জোড়াই একই প্যাটার্ন অনুসরণ করে।<br>$QRU$-$TUX$<br>$STW$-$VWZ$",
-    options: ["GGI-IJM", "GGI-JKN", "GHK-IKM", "GHK-JKN"],
-    answer: 2
-  },
-  {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $MING$, $TPUN$-এর সাথে সম্পর্কিত। একইভাবে $OKPI$, $VRWP$-এর সাথে সম্পর্কিত। প্রদত্ত বিকল্পগুলোর মধ্যে কোনটির সাথে $JFKD$ একই যুক্তিতে সম্পর্কিত?",
-    options: ["QMRK", "QMKI", "QMJU", "QRHY"],
-    answer: 0
-  },
-  {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $ORVX$, $YBFH$-এর সাথে সম্পর্কিত। একইভাবে $ADHJ$, $KNRT$-এর সাথে সম্পর্কিত। একই যুক্তি অনুসরণ করলে $JMQS$ নিচের কোনটির সাথে সম্পর্কিত?",
-    options: ["TWAC", "TXZB", "TVZC", "TWZC"],
-    answer: 0
-  },
-  {
-    question: "যে জোড়াটি নিচে দেওয়া দুটি জোড়ের সেটের মতো একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো। উভয় জোড়াই একই প্যাটার্ন অনুসরণ করে।<br>$OAT: QWV$<br>$SSX: UOZ$",
-    options: ["LWK: PUO", "WKB: YGD", "UST: WPV", "TKY: WGB"],
-    answer: 0
-  },
-  {
-    question: "যে জোড়াটি নিচে দেওয়া দুটি জোড়ার মতো একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো। উভয় জোড়াই একই প্যাটার্ন অনুসরণ করে।<br>$TRT$-$WUW$<br>$IGI$-$LJL$",
-    options: ["DAB-FDF", "DBD-GEG", "DBD-FEF", "DAB-GEG"],
-    answer: 0
-  },
-  {
-    question: "যে জোড়াটি নিচে দেওয়া দুটি জোড়ার মতো একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো। উভয় জোড়াই একই প্যাটার্ন অনুসরণ করে।<br>$HDH$-$JFJ$<br>$PLP$-$RNR$",
-    options: ["UPS-VRV", "UQU-WSW", "UPS-WSW", "UQU-VSV"],
-    answer: 1
-  },
-  {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $FAME$, $NIUM$-এর সাথে সম্পর্কিত। একইভাবে $LGSK$, $TOAS$-এর সাথে সম্পর্কিত। প্রদত্ত বিকল্পগুলোর মধ্যে কোনটির সাথে $JEQI$ একই যুক্তিতে সম্পর্কিত?",
-    options: ["RQWE", "RMYU", "REQS", "RMYQ"],
+    question: "FSX : ANS এবং MVD : HQY — এই দুটি জোড়ের একই প্যাটার্ন অনুসরণকারী জোড়াটি বেছে নাও।",
+    options: ["HWY : DSU", "QFH : ODF", "IXZ : FUV", "JYA : ETV"],
     answer: 3
   },
   {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $YWAZ$, $WUYX$-এর সাথে সম্পর্কিত। একইভাবে $ECGF$, $CAED$-এর সাথে সম্পর্কিত। একই যুক্তি অনুসরণ করলে $VTXW$ নিচের কোনটির সাথে সম্পর্কিত?",
-    options: ["TQUU", "TRVU", "TRUU", "TSUA"],
-    answer: 2
-  },
-  {
-    question: "যে জোড়াটি নিচে দেওয়া দুটি জোড়ার মতো একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো। উভয় জোড়াই একই প্যাটার্ন অনুসরণ করে।<br>$ABF$-$JKO$<br>$DEI$-$MNR$",
-    options: ["RSW-ABF", "RRU-ZAE", "RRU-ABF", "RSW-ZBE"],
-    answer: 0
-  },
-  {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $CYUW$, $YUQS$-এর সাথে সম্পর্কিত। একইভাবে $OKGI$, $KGCE$-এর সাথে সম্পর্কিত। একই যুক্তি অনুসরণ করলে $IEAC$ নিচের কোনটির সাথে সম্পর্কিত?",
-    options: ["EAVY", "EAWY", "EBVB", "EZVY"],
+    question: "BIK : IPR এবং EAT : LHA — এই দুটি জোড়ের একই প্যাটার্ন অনুসরণকারী জোড়াটি বেছে নাও।",
+    options: ["YEL : HLE", "NET : GLA", "MIT : TQB", "PIC : WPJ"],
     answer: 3
   },
   {
-    question: "যে জোড়াটি নিচে দেওয়া দুটি জোড়ের সেটের মতো একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো। উভয় জোড়াই একই প্যাটার্ন অনুসরণ করে।<br>$BOA: XQW$<br>$TSS: PUO$",
-    options: ["YGD: WKB", "DWP: AYM", "LWK: HYG", "KTO: HWL"],
-    answer: 2
-  },
-  {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $YVYU$, $SPSO$-এর সাথে সম্পর্কিত। একইভাবে $OLOK$, $IFIE$-এর সাথে সম্পর্কিত। প্রদত্ত বিকল্পগুলোর মধ্যে কোনটির সাথে $RORN$ একই যুক্তিতে সম্পর্কিত?",
-    options: ["LJKN", "LHKH", "LIKH", "LILH"],
-    answer: 2
-  },
-  {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $MLMN$, $POPQ$-এর সাথে সম্পর্কিত। একইভাবে $JIJK$, $MLMN$-এর সাথে সম্পর্কিত। একই যুক্তি অনুসরণ করলে $WVWX$ নিচের কোনটির সাথে সম্পর্কিত?",
-    options: ["ZYZA", "ZZYZ", "ZXYA", "ZYYA"],
-    answer: 0
-  },
-  {
-    question: "যে জোড়াটি নিচে দেওয়া দুটি জোড়ের সেটের মতো একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো। উভয় জোড়াই একই প্যাটার্ন অনুসরণ করে।<br>$UST: WPV$<br>$YMX: AJZ$",
-    options: ["CGB: EDD", "AYM: DWP", "TKY: WGB", "HAM: KXP"],
-    answer: 2
-  },
-  {
-    question: "যে জোড়াটি নিচে দেওয়া দুটি জোড়ার মতো একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো। উভয় জোড়াই একই প্যাটার্ন অনুসরণ করে।<br>$VZY$-$XBA$<br>$CGF$-$EIH$",
-    options: ["BEC-CGF", "BFE-CHF", "BEC-DHG", "BFE-DHG"],
-    answer: 2
-  },
-  {
-    question: "যে জোড়াটি নিচে দেওয়া দুটি জোড়ার মতো একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো। উভয় জোড়াই একই প্যাটার্ন অনুসরণ করে।<br>$NJG$-$DZW$<br>$DZW$-$TPM$",
-    options: ["VQM-KGD", "VRO-LHE", "VRO-KHD", "VQM-LHE"],
-    answer: 2
-  },
-  {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $TXBZ$, $AEIG$-এর সাথে সম্পর্কিত। একইভাবে $DHLJ$, $KOSQ$-এর সাথে সম্পর্কিত। একই যুক্তি অনুসরণ করলে $RVZX$ নিচের কোনটির সাথে সম্পর্কিত?",
-    options: ["YBFE", "YCFE", "YDFN", "YCGE"],
-    answer: 1
-  },
- {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে `OPTQ`, `PQUR`-এর সাথে সম্পর্কিত। একইভাবে `LMQN`, `MNRO`-এর সাথে সম্পর্কিত। একই যুক্তি অনুসরণ করে `ABFC` নিচের কোনটির সাথে সম্পর্কিত?",
-    options: ["BDFH", "BBFD", "BCFD", "BCGD"],
-    answer: 2
-  },
-  {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে `DZWV`, `ZVSR`-এর সাথে সম্পর্কিত। একইভাবে `IEBA`, `EAXW`-এর সাথে সম্পর্কিত। প্রদত্ত বিকল্পগুলোর মধ্যে `OKHG` কার সাথে সম্পর্কিত?",
-    options: ["KGCC", "KGDC", "KFCC", "KHCE"],
-    answer: 0
-  },
-  {
-    question: "নিচে দুটি জোড়া দেওয়া আছে যা একই প্যাটার্ন অনুসরণ করে। নিচের কোন জোড়াটি একই প্যাটার্ন অনুসরণ করে?<br>`GLR : EJV`<br>`MTS : KRW`",
-    options: ["KKJ : IIM", "MXP : KZT", "LHO : JFS", "JMN : HLR"],
-    answer: 2
-  },
-  {
-    question: "কোন অক্ষর-গুচ্ছগুলো `#` ও `%`-এর জায়গায় বসলে `::`-এর বাম দিকের সম্পর্ক ডান দিকের সম্পর্কের মতো হবে?<br>`# : KHO :: MJQ : %`",
-    options: [
-      "`# = JGM`, `% = NKR`",
-      "`# = JGN`, `% = NKR`",
-      "`# = JGN`, `% = NKS`",
-      "`# = JGN`, `% = NLR`"
-    ],
+    question: "EIM : OSW এবং HLP : RVZ — এই দুটি জোড়ের একই প্যাটার্ন অনুসরণকারী জোড়াটি বেছে নাও।",
+    options: ["LPT : VYC", "SWA : CGK", "GLQ : JNR", "NRV : XBE"],
     answer: 1
   },
   {
-    question: "নিচে দুটি জোড়া দেওয়া আছে যা একই প্যাটার্ন অনুসরণ করে। নিচের কোন জোড়াটি একই প্যাটার্ন অনুসরণ করে?<br>`BKP : EMM`<br>`JLQ : MNN`",
-    options: ["QDJ : TFG", "BPN : ESK", "KXL : NYI", "INX : LPV"],
-    answer: 0
-  },
-  {
-    question: "নিচে দুটি জোড়া দেওয়া আছে যা একই প্যাটার্ন অনুসরণ করে। নিচের কোন জোড়াটি একই প্যাটার্ন অনুসরণ করে?<br>`DTP : ARS`<br>`GPN : DNQ`",
-    options: ["EYQ : BWT", "FJU : CHW", "NQQ : KNR", "NIR : KGT"],
+    question: "ACG : DFJ এবং PRT : SUW — এই দুটি জোড়ের একই প্যাটার্ন অনুসরণকারী জোড়াটি বেছে নাও।",
+    options: ["BDF : EGI", "KMO : NPR", "CEG : FHJ", "MOQ : PRT"],
     answer: 1
   },
   {
-    question: "নিচে দুটি জোড়া দেওয়া আছে যা একই প্যাটার্ন অনুসরণ করে। নিচের কোন জোড়াটি একই প্যাটার্ন অনুসরণ করে?<br>`IQI : GSK`<br>`OMP : MOR`",
-    options: ["SMJ : QOK", "DVR : BXT", "GWS : EXU", "LKC : JMD"],
-    answer: 0
-  },
-  {
-    question: "নিচে দুটি জোড়া দেওয়া আছে যা একই প্যাটার্ন অনুসরণ করে। নিচের কোন জোড়াটি একই প্যাটার্ন অনুসরণ করে?<br>`JJG : MHE`<br>`WTQ : ZRO`",
-    options: ["KLH : MJF", "GHO : JGM", "RVL : UTJ", "JKJ : MMH"],
-    answer: 0
-  },
-  {
-    question: "নিচে দুটি জোড়া দেওয়া আছে যা একই প্যাটার্ন অনুসরণ করে। নিচের কোন জোড়াটি একই প্যাটার্ন অনুসরণ করে?<br>`EAP : GDM`<br>`HCN : JFK`",
-    options: ["DQJ : FSG", "KDO : MGL", "OPF : QSB", "NIU : PLQ"],
-    answer: 1
-  },
-  {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে `JMRB`, `FINX`-এর সাথে সম্পর্কিত। একইভাবে `NYQT`, `JUMP`-এর সাথে সম্পর্কিত। একই যুক্তি অনুসরণ করে `KSCL` নিচের কোনটির সাথে সম্পর্কিত?",
-    options: ["GOYH", "IQAK", "HPZI", "FNXG"],
-    answer: 0
-  },
-  {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে `NOPS`, `RSTW`-এর সাথে সম্পর্কিত। একইভাবে `JKLO`, `NOPS`-এর সাথে সম্পর্কিত। একই যুক্তি অনুসরণ করে `DEFI` নিচের কোনটির সাথে সম্পর্কিত?",
-    options: ["HJIP", "HIJM", "HIIM", "HHIM"],
-    answer: 1
-  },
-  {
-    question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে `MJHE`, `GDBY`-এর সাথে সম্পর্কিত। একইভাবে `GDBY`, `AXVS`-এর সাথে সম্পর্কিত। একই যুক্তি অনুসরণ করে `YVTQ` নিচের কোনটির সাথে সম্পর্কিত?",
-    options: ["SQMT", "SOMK", "SPMK", "SPNK"],
+    question: "ZWT : XUR এবং RPN : PNL — এই দুটি জোড়ের একই প্যাটার্ন অনুসরণকারী জোড়াটি বেছে নাও।",
+    options: ["TVR : RTP", "KJH : IGF", "QOM : OMK", "WUS : USQ"],
     answer: 2
   },
   {
-    question: "নিচে দুটি জোড়া দেওয়া আছে যা একই প্যাটার্ন অনুসরণ করে। নিচের কোন জোড়াটি একই প্যাটার্ন অনুসরণ করে?<br>`KCK : HEG`<br>`OIP : LKL`",
-    options: ["IFM : FII", "SLN : PNK", "TLL : QNG", "RBQ : ODM"],
-    answer: 0
+    question: "BDF : GIK এবং QSU : VXZ — এই দুটি জোড়ের একই প্যাটার্ন অনুসরণকারী জোড়াটি বেছে নাও।",
+    options: ["CEG : HJL", "MOQ : RTV", "ACE : FHJ", "JLN : OQS"],
+    answer: 1
+  },
+  {
+    question: "KMO : NPR এবং FHJ : IKM — এই দুটি জোড়ের একই প্যাটার্ন অনুসরণকারী জোড়াটি বেছে নাও।",
+    options: ["BDF : EGI", "ACE : DFH", "QSU : TVX", "LNP : OQS"],
+    answer: 2
   }
 ];
