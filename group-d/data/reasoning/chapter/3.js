@@ -1,4 +1,4 @@
-window.MCQ_SET_TITLE = "Analogy (type 3";
+window.MCQ_SET_TITLE = "Analogy - (type 3";
 window.MCQ_DATA = [
   {
     question: "বিকল্পগুলি থেকে, নিচে প্রদত্ত ত্রয়ী দু'টির মতো অনুরূপ বিন্যাস অনুসরণকারী ত্রয়ীটি চয়ন করুন। উভয় ত্রয়ী অনুরূপ বিন্যাস অনুসরণ করে।<br>NS-LQ-JM<br>RW-PU-NQ",
