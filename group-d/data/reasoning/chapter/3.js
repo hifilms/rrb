@@ -1,4 +1,4 @@
-window.MCQ_SET_TITLE = "Analogy - (type 3";
+window.MCQ_SET_TITLE = "Analogy - (type 3)";
 window.MCQ_DATA = [
   {
     question: "বিকল্পগুলি থেকে, নিচে প্রদত্ত ত্রয়ী দু'টির মতো অনুরূপ বিন্যাস অনুসরণকারী ত্রয়ীটি চয়ন করুন। উভয় ত্রয়ী অনুরূপ বিন্যাস অনুসরণ করে।<br>NS-LQ-JM<br>RW-PU-NQ",
@@ -28,7 +28,7 @@ window.MCQ_DATA = [
   {
     question: "বিকল্পগুলি থেকে, নিচে প্রদত্ত ত্রয়ী দু'টির মতো অনুরূপ বিন্যাস অনুসরণকারী ত্রয়ীটি চয়ন করুন। উভয় ত্রয়ী অনুরূপ বিন্যাস অনুসরণ করে।<br>PI - MF - KN<br>SL - PI - NQ",
     options: ["WO - SK - QU", "WO - SL - QU", "VO - SL - QU", "VO - SL - QT"],
-    answer: 2
+    answer: 3
   },
   {
     question: "বিকল্পগুলি থেকে, নিচে প্রদত্ত ত্রয়ী দু'টির মতো অনুরূপ বিন্যাস অনুসরণকারী ত্রয়ীটি চয়ন করুন। উভয় ত্রয়ী অনুরূপ বিন্যাস অনুসরণ করে।<br>OH - QK - TV<br>LE - NH - QS",
@@ -38,7 +38,7 @@ window.MCQ_DATA = [
   {
     question: "বিকল্পগুলি থেকে, নিচে প্রদত্ত ত্রয়ী দু'টির মতো অনুরূপ বিন্যাস অনুসরণকারী ত্রয়ীটি চয়ন করুন। উভয় ত্রয়ী অনুরূপ বিন্যাস অনুসরণ করে।<br>WP - SL - OR<br>TM - PI - LO",
     options: ["RJ - MF - IK", "QJ - MF - IL", "RJ - ME - IK", "QJ - MF - IK"],
-    answer: 3
+    answer: 1
   },
   {
     question: "বিকল্পগুলি থেকে, নিচে প্রদত্ত ত্রয়ী দু'টির মতো অনুরূপ বিন্যাস অনুসরণকারী ত্রয়ীটি চয়ন করুন। উভয় ত্রয়ী অনুরূপ বিন্যাস অনুসরণ করে।<br>NG - LE - JL<br>KD - IB - GI",
@@ -47,7 +47,7 @@ window.MCQ_DATA = [
   },
   {
     question: "বিকল্পগুলি থেকে, নিচে প্রদত্ত ত্রয়ী দু'টির মতো অনুরূপ বিন্যাস অনুসরণকারী ত্রয়ীটি চয়ন করুন। উভয় ত্রয়ী অনুরূপ বিন্যাস অনুসরণ করে।<br>AB - CD - EF<br>GH - IJ - KL",
-    options: ["MN - OP - QR", "MN - PQ - RS", "NO - PQ - RS", "LM - NO - PQ"],
+    options: ["MN - OP - QR", "MN - PQ - RS", "NO - PQ - RT", "LM - NO - OQ"],
     answer: 0
   }
 ];
