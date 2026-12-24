@@ -32,22 +32,22 @@ window.MCQ_DATA = [
   },
   {
     question: "যে জোড়াটি ACG : DFJ এবং PRV : SUY-এর একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো।",
-    options: ["BDF : EGI", "KMO : NPR", "TVX : WYA", "HJL : KMO"],
+    options: ["BDF : EGJ", "KMO : NPR", "TVX : WYB", "HJM : KMO"],
     answer: 1
   },
   {
     question: "যে জোড়াটি ZXV : WUS এবং TRP : QOM-এর একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো।",
-    options: ["NLJ : KIG", "OMK : LJH", "USQ : RPN", "VTR : SQO"],
+    options: ["NLJ : KIG", "OML : LJH", "URQ : RPN", "VTR : SQN"],
     answer: 0
   },
   {
     question: "যে জোড়াটি BEH : GJM এবং CFI : HKN-এর একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো।",
-    options: ["DGJ : ILO", "ADI : FJN", "EHK : JMP", "FJL : KOQ"],
+    options: ["DGH : ILO", "ADI : FJN", "EHK : JMP", "FJL : KOR"],
     answer: 2
   },
   {
-    question: "যে জোড়াটি DGN : IMR এবং FKP : KPU-এর একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো।",
-    options: ["HMR : MPV", "CFL : HKQ", "EJQ : JOV", "GLS : LQX"],
+    question: "যে জোড়াটি DGN : ILQ এবং FKP : KPU-এর একই প্যাটার্ন অনুসরণ করে তা নির্বাচন করো।",
+    options: ["HMR : MRW", "CFL : HKR", "EJQ : JKV", "GLS : MQX"],
     answer: 0
   }
 ];
