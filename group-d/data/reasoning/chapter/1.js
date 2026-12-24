@@ -1,4 +1,4 @@
-window.MCQ_SET_TITLE = "Analogy — Letter Analogy";
+window.MCQ_SET_TITLE = "Analogy — Letter";
 window.MCQ_DATA = [
   {
     question: "ইংরেজি বর্ণমালার ক্রমের ভিত্তিতে $FCBY$, $CZYV$-এর সাথে সম্পর্কিত। একইভাবে $HEDA$, $EBAX$-এর সাথে সম্পর্কিত। একই যুক্তি অনুসরণ করলে $KHGD$ নিচের কোনটির সাথে সম্পর্কিত?",
