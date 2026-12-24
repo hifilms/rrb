@@ -1,4 +1,4 @@
-window.MCQ_SET_TITLE = "Letter Analogy (# and %) Reasoning (RRB Practice Set)";
+window.MCQ_SET_TITLE = "Analogy - (type 2)";
 window.MCQ_DATA = [
   {
     question: "# : OQO :: HJH : % — নিচের কোন অক্ষর-গুচ্ছ দুটি # এবং % এর স্থানে বসলে উভয় পক্ষের সম্পর্ক একই হবে?",
