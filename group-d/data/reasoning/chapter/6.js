@@ -1,4 +1,4 @@
-window.MCQ_SET_TITLE = "Analogous - (type 6)";
+window.MCQ_SET_TITLE = "Analogy - (type 6)";
 window.MCQ_DATA = [
   {
     question: "ইংরাজি বর্ণানুক্রম অনুসারে, REAG একটি নির্দিষ্ট পদ্ধতিতে FSOU এর সঙ্গে সম্পর্কিত। অনুরূপ পদ্ধতি অনুসারে VIEK সম্পর্কিত JWSY এর সঙ্গে। অনুরূপ পদ্ধতি অনুসরণ করে LYUA নিচের কোন বিকল্পটির সঙ্গে সম্পর্কিত?",
