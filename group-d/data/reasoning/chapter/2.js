@@ -1,13 +1,53 @@
-window.MCQ_SET_TITLE = "Analogy — Letter-Number";
+window.MCQ_SET_TITLE = "Letter Analogy (# and %) Reasoning (RRB Practice Set)";
 window.MCQ_DATA = [
   {
-    question: "$TU\\ 8$, $YZ\\ 17$-এর সাথে একটি নির্দিষ্ট উপায়ে সম্পর্কিত। একইভাবে $PH\\ 14$, $UM\\ 23$-এর সাথে সম্পর্কিত। প্রদত্ত বিকল্পগুলোর মধ্যে কোনটির সাথে $KC\\ 17$ একই যুক্তিতে সম্পর্কিত?",
-    options: ["OH 26", "PG 26", "PH 26", "OG 27"],
+    question: "# : OQO :: HJH : % — নিচের কোন অক্ষর-গুচ্ছ দুটি # এবং % এর স্থানে বসলে উভয় পক্ষের সম্পর্ক একই হবে?",
+    options: ["#=LPN, %=KMK", "#=LNL, %=KMK", "#=LNK, %=JLJ", "#=LNL, %=KLL"],
+    answer: 1
+  },
+  {
+    question: "# : QRU :: FGJ : % — নিচের কোন অক্ষর-গুচ্ছ দুটি # এবং % এর স্থানে বসলে উভয় পক্ষের সম্পর্ক একই হবে?",
+    options: ["#=LMH, %=KMP", "#=LMB, %=KMJ", "#=LMD, %=KMS", "#=LMP, %=KLO"],
+    answer: 3
+  },
+  {
+    question: "# : WYA :: VXZ : % — নিচের কোন অক্ষর-গুচ্ছ দুটি # এবং % এর স্থানে বসলে উভয় পক্ষের সম্পর্ক একই হবে?",
+    options: ["#=RVX, %=ACE", "#=RTV, %=ABF", "#=RTV, %=ACE", "#=RTU, %=ZBD"],
+    answer: 2
+  },
+  {
+    question: "# : PSX :: EHM : % — নিচের কোন অক্ষর-গুচ্ছ দুটি # এবং % এর স্থানে বসলে উভয় পক্ষের সম্পর্ক একই হবে?",
+    options: ["#=OIU, %=KIP", "#=MOI, %=IJP", "#=MPU, %=HKP", "#=MNU, %=PLP"],
+    answer: 2
+  },
+  {
+    question: "# : RLQ :: QKP : % — নিচের কোন অক্ষর-গুচ্ছ দুটি # এবং % এর স্থানে বসলে উভয় পক্ষের সম্পর্ক একই হবে?",
+    options: ["#=PON, %=TJU", "#=OLN, %=TNU", "#=OOI, %=YYS", "#=OIN, %=TNS"],
+    answer: 3
+  },
+  {
+    question: "# : SVX :: GJL : % — নিচের কোন অক্ষর-গুচ্ছ দুটি # এবং % এর স্থানে বসলে উভয় পক্ষের সম্পর্ক একই হবে?",
+    options: ["#=IRN, %=QTL", "#=ILN, %=QLP", "#=ILN, %=QTV", "#=ILD, %=QTH"],
+    answer: 2
+  },
+  {
+    question: "# : FHK :: BDF : % — নিচের কোন অক্ষর-গুচ্ছ দুটি # এবং % এর স্থানে বসলে উভয় পক্ষের সম্পর্ক একই হবে?",
+    options: ["#=CEH, %=EGI", "#=BDF, %=GIK", "#=DFH, %=EGJ", "#=CEG, %=FHJ"],
     answer: 0
   },
-{
-    question: "একটি নির্দিষ্ট নিয়মে `GH 9`, `JG 28`-এর সাথে সম্পর্কিত। একইভাবে `HH 13`, `KG 32`-এর সাথে সম্পর্কিত। একই যুক্তি অনুসরণ করে `OP 23` নিচের কোন বিকল্পটির সাথে সম্পর্কিত?",
-    options: ["SP 44", "SO 38", "RP 42", "RO 42"],
-    answer: 3
+  {
+    question: "# : MPR :: ILN : % — নিচের কোন অক্ষর-গুচ্ছ দুটি # এবং % এর স্থানে বসলে উভয় পক্ষের সম্পর্ক একই হবে?",
+    options: ["#=JMO, %=LOQ", "#=JLO, %=LOR", "#=KMO, %=LNQ", "#=JMO, %=LNO"],
+    answer: 0
+  },
+  {
+    question: "# : ZBD :: YAC : % — নিচের কোন অক্ষর-গুচ্ছ দুটি # এবং % এর স্থানে বসলে উভয় পক্ষের সম্পর্ক একই হবে?",
+    options: ["#=WYA, %=BDF", "#=VXZ, %=CEG", "#=UWY, %=CEG", "#=VXZ, %=BDF"],
+    answer: 1
+  },
+  {
+    question: "# : TVX :: ACE : % — নিচের কোন অক্ষর-গুচ্ছ দুটি # এবং % এর স্থানে বসলে উভয় পক্ষের সম্পর্ক একই হবে?",
+    options: ["#=PRT, %=EGI", "#=QSU, %=DFH", "#=OQS, %=FHJ", "#=PRT, %=DFH"],
+    answer: 0
   }
 ];
