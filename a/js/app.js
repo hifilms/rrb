@@ -293,7 +293,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       player.state.autoNext = saved.autoNext;
       els.autoNextBtn.classList.toggle("active", saved.autoNext);
       els.autoNextBtn.setAttribute("aria-pressed", String(saved.autoNext));
-      els.autoNextText.textContent = `Auto-Next: ${saved.autoNext ? "ON" : "OFF"}`;
+      els.autoNextText.textContent = `${saved.autoNext ? "ON" : "OFF"}`;
     }
 
     const cat = categories.find((c) => c.id === saved.categoryId);
