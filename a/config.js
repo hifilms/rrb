@@ -25,7 +25,8 @@ const APP_CONFIG = {
       folder: "audio/science",
       tracks: [
         { file: "1.m4a", title: "Exploration" },
-        { file: "2.m4a", title: "Earth System" }
+        { file: "2.m4a", title: "Earth System" }, 
+        { file: "3.m4a", title: "Environment" } 
       ]
     }
     /*
