@@ -280,7 +280,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     player.setAutoNext(nextVal);
     els.autoNextBtn.classList.toggle("active", nextVal);
     els.autoNextBtn.setAttribute("aria-pressed", String(nextVal));
-    els.autoNextText.textContent = `Auto-Next: ${nextVal ? "ON" : "OFF"}`;
+    els.autoNextText.textContent = `${nextVal ? "ON" : "OFF"}`;
   });
 
   const saved = await StudyDB.loadState();
