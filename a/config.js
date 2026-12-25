@@ -1,0 +1,44 @@
+/**
+ * Study Audio PWA Configuration
+ * ---------------------------------
+ * নতুন ক্যাটাগরি যোগ করতে নিচের CATEGORIES অ্যারেতে একটি অবজেক্ট যুক্ত করুন।
+ * প্রতিটি ফোল্ডারে MP3 ফাইল রেখে শুধু { file, title } জুড়ে দিলেই হবে।
+ */
+const APP_CONFIG = {
+    lockPin: "123456", // 6-digit PIN (লক না চাইলে "" রাখুন)
+  skipSeconds: 10, // -10s / +10s বাটন (চাইলে 15 করতে পারেন)
+  speedOptions: [1, 1.25, 1.5, 1.75, 2],
+  categories: [/*
+    {
+      id: "current-affairs",
+      label: "Current Affairs",
+      folder: "audio/current-affairs",
+      tracks: [
+        { file: "jan-2026.mp3", title: "January 2026 Highlights" },
+        { file: "feb-2026.mp3", title: "February 2026 Highlights" },
+        { file: "mar-2026.mp3", title: "March 2026 Highlights" }
+      ]
+    },*/
+    {
+      id: "general-science",
+      label: "Science",
+      folder: "audio/science",
+      tracks: [
+        { file: "1.m4a", title: "Exploration" },
+        { file: "2.m4a", title: "Earth System" }
+      ]
+    }
+    /*
+    // ভবিষ্যতে নতুন ক্যাটাগরি যোগ করার উদাহরণ:
+    ,{
+      id: "physics",
+      label: "Physics", // না দিলে id থেকে অটো "Physics" হয়ে যাবে
+      folder: "audio/physics",
+      tracks: [
+        { file: "motion.mp3", title: "Motion" },
+        { file: "work-energy.mp3", title: "Work & Energy" }
+      ]
+    }
+    */
+  ]
+};
