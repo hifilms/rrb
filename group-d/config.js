@@ -50,7 +50,7 @@ const APP_CONFIG = {
           id: "science_pyq",
           title: "PYQ",
           folder: "science/pyq",
-          totalSets: 29
+          totalSets: 42
         },
         {
           id: "biology",
