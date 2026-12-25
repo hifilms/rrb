@@ -4,6 +4,7 @@ class StudyPlayer {
     this.cb = callbacks;
     this.currentObjectUrl = null;
     this.downloadController = null;
+    this.bgDownloadTimer = null;
     this.lastSaveTime = 0;
 
     this.state = {
@@ -29,6 +30,11 @@ class StudyPlayer {
       }
       this.audio.playbackRate = this.state.playbackRate;
       this._updateMediaSession();
+    });
+
+    this.audio.addEventListener("playing", () => {
+      this.cb.onPlayStateChange(true);
+      this._scheduleBackgroundDownload();
     });
 
     this.audio.addEventListener("timeupdate", () => {
@@ -62,11 +68,19 @@ class StudyPlayer {
     });
   }
 
-  async loadTrack(trackInfo, resumeTime = 0, autoPlay = false) {
+  _clearBgTasks() {
+    if (this.bgDownloadTimer) {
+      clearTimeout(this.bgDownloadTimer);
+      this.bgDownloadTimer = null;
+    }
     if (this.downloadController) {
       this.downloadController.abort();
       this.downloadController = null;
     }
+  }
+
+  async loadTrack(trackInfo, resumeTime = 0, autoPlay = false) {
+    this._clearBgTasks();
 
     this.state.key = trackInfo.key;
     this.state.categoryId = trackInfo.categoryId;
@@ -93,9 +107,10 @@ class StudyPlayer {
       }
 
       this._revokeObjectUrl();
+      // স্ট্রিমিংকে সর্বোচ্চ অগ্রাধিকার: আগে src সেট ও প্লে
+      this.audio.preload = "auto";
       this.audio.src = trackInfo.url;
       this.cb.onCacheStatus("Streaming...");
-      this._downloadInBackground(trackInfo.key, trackInfo.url);
     }
 
     this.audio.playbackRate = this.state.playbackRate;
@@ -105,13 +120,33 @@ class StudyPlayer {
       try {
         await this.audio.play();
       } catch (_) {}
+      // প্লে শুরু না হলেও কিছুক্ষণ পর ব্যাকগ্রাউন্ড ডাউনলোডের চেষ্টা
+      this._scheduleBackgroundDownload();
     }
     return true;
+  }
+
+  _scheduleBackgroundDownload() {
+    if (this.bgDownloadTimer || this.downloadController) return;
+    if (!this.state.key || !this.state.url || !navigator.onLine) return;
+    if (this.audio.src && this.audio.src.startsWith("blob:")) return;
+
+    const targetKey = this.state.key;
+    const targetUrl = this.state.url;
+
+    // ২ সেকেন্ড দেরিতে ব্যাকগ্রাউন্ড ডাউনলোড শুরু হবে, যাতে প্রথম বাফারিং আটকে না যায়
+    this.bgDownloadTimer = setTimeout(() => {
+      this.bgDownloadTimer = null;
+      if (this.state.key !== targetKey) return;
+      this._downloadInBackground(targetKey, targetUrl);
+    }, 2000);
   }
 
   async _downloadInBackground(key, url) {
     const controller = new AbortController();
     this.downloadController = controller;
+    this.cb.onCacheStatus("Caching in background...");
+
     try {
       const res = await fetch(url, { signal: controller.signal });
       if (!res.ok) return;
@@ -119,7 +154,15 @@ class StudyPlayer {
       if (this.state.key !== key) return;
       await StudyDB.saveCurrentAudio(key, blob);
       this.cb.onCacheStatus("Saved offline");
-    } catch (_) {}
+    } catch (_) {
+      if (this.state.key === key) {
+        this.cb.onCacheStatus("Streaming...");
+      }
+    } finally {
+      if (this.downloadController === controller) {
+        this.downloadController = null;
+      }
+    }
   }
 
   _setObjectUrl(blob) {
