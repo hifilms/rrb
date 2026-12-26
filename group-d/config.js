@@ -37,7 +37,7 @@ const APP_CONFIG = {
           id: "reasoning_chapter",
           title: "Typewise",
           folder: "reasoning/chapter",
-          totalSets: 10
+          totalSets: 11
         }
       ]
     },
