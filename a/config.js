@@ -26,7 +26,9 @@ const APP_CONFIG = {
       tracks: [
         { file: "1.m4a", title: "Exploration" },
         { file: "2.m4a", title: "Earth System" }, 
-        { file: "3.m4a", title: "Environment" } 
+        { file: "3.m4a", title: "Environment" }, 
+        { file: "4.m4a", title: "Cell" }, 
+        { file: "5.m4a", title: "Tissue" }
       ]
     }
     /*
