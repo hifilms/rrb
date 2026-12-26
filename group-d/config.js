@@ -18,7 +18,7 @@ const APP_CONFIG = {
           id: "chapter",
           title: "Typewise",
           folder: "math/chapter",
-          totalSets: 3
+          totalSets: 4
         }
       ]
     },
@@ -50,7 +50,7 @@ const APP_CONFIG = {
           id: "science_pyq",
           title: "PYQ",
           folder: "science/pyq",
-          totalSets: 49
+          totalSets: 57
         },
         {
           id: "biology",
