@@ -28,7 +28,11 @@ const APP_CONFIG = {
         { file: "2.m4a", title: "Earth System" }, 
         { file: "3.m4a", title: "Environment" }, 
         { file: "4.m4a", title: "Cell" }, 
-        { file: "5.m4a", title: "Tissue" }
+        { file: "5.m4a", title: "Tissue" },
+        { file: "6.m4a", title: "Reproduction" }, 
+        { file: "7.m4a", title: "Diversity" }, 
+        { file: "8.m4a", title: "Life Processe" }, 
+        { file: "9.m4a", title: "Control & Coordinatio" }
       ]
     }
     /*
