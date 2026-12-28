@@ -12,7 +12,7 @@ const APP_CONFIG = {
           id: "pyq",
           title: "PYQ",
           folder: "math/pyq",
-          totalSets: 27
+          totalSets: 35
         },
         {
           id: "chapter",
