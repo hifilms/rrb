@@ -31,7 +31,7 @@ const APP_CONFIG = {
           id: "reasoning_pyq",
           title: "PYQ",
           folder: "reasoning/pyq",
-          totalSets: 32
+          totalSets: 40
         },
         {
           id: "reasoning_chapter",
