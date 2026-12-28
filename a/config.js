@@ -32,7 +32,8 @@ const APP_CONFIG = {
         { file: "6.m4a", title: "Reproduction" }, 
         { file: "7.m4a", title: "Diversity" }, 
         { file: "8.m4a", title: "Life Processe" }, 
-        { file: "9.m4a", title: "Control & Coordinatio" }
+        { file: "9.m4a", title: "Control & Coordinatio" },
+        { file: "10.m4a", title: "Heredity" }
       ]
     }
     /*
