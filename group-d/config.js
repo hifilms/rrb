@@ -93,7 +93,7 @@ const APP_CONFIG = {
           id: "ca_chapter",
           title: "Typewise",
           folder: "current_affairs/chapter",
-          totalSets: 5
+          totalSets: 10
         }
       ]
     },
