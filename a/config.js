@@ -37,7 +37,8 @@ const APP_CONFIG = {
         { file: "11.m4a", title: "Motion" }, 
         { file: "12.m4a", title: "Force" }, 
         { file: "13.m4a", title: "Work & Energy" },
-        { file: "14.m4a", title: "Sound" }
+        { file: "14.m4a", title: "Sound" },
+        { file: "15.m4a", title: "Light" }
       ]
     }
     /*
