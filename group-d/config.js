@@ -85,7 +85,7 @@ const APP_CONFIG = {
       subcategories: [
         {
           id: "ca_pyq",
-          title: "MIX",
+          title: "PYQ",
           folder: "current_affairs/mix",
           totalSets: 2
         },
