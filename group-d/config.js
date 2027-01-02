@@ -90,9 +90,9 @@ const APP_CONFIG = {
           totalSets: 2
         },
         {
-          id: "ca_chapter",
-          title: "Typewise",
-          folder: "current_affairs/chapter",
+          id: "ca_sports",
+          title: "Sports",
+          folder: "current_affairs/sports",
           totalSets: 1
         }
       ]
