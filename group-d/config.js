@@ -93,7 +93,7 @@ const APP_CONFIG = {
           id: "ca_sports",
           title: "Sports",
           folder: "current_affairs/sports",
-          totalSets: 1
+          totalSets: 2
         }
       ]
     },
