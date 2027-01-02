@@ -94,6 +94,12 @@ const APP_CONFIG = {
           title: "Sports",
           folder: "current_affairs/sports",
           totalSets: 2
+        },
+        {
+          id: "ca_awards",
+          title: "Awards",
+          folder: "current_affairs/awards",
+          totalSets: 1
         }
       ]
     },
