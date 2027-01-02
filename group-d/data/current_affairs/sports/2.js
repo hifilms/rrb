@@ -1,4 +1,4 @@
-window.MCQ_SET_TITLE = "Youth Olympic Games";
+window.MCQ_SET_TITLE = "YOG 2026";
 window.MCQ_DATA = [
   {
     question: "৪র্থ গ্রীষ্মকালীন ইয়ুথ অলিম্পিক গেমস ২০২৬ কোন দেশে অনুষ্ঠিত হয়েছে?",
